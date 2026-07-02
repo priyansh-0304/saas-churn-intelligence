@@ -1,0 +1,17 @@
+{
+  "model": "XGBoost (Optuna-tuned, SMOTE, deduplicated data)",
+  "accuracy": 0.9743842364532019,
+  "precision": 0.9493670886075949,
+  "recall": 0.8928571428571429,
+  "f1": 0.9202453987730062,
+  "roc_auc": 0.9834289087535841,
+  "best_params": {
+    "max_depth": 8,
+    "learning_rate": 0.08660487923919899,
+    "n_estimators": 381,
+    "subsample": 0.8395557123330539,
+    "colsample_bytree": 0.7296684099237583,
+    "min_child_weight": 1,
+    "gamma": 0.023148878049267907
+  }
+}
